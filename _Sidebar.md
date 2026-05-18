@@ -21,3 +21,4 @@
 - [Workspaces](Workspaces)
 - [Preferences](Preferences)
 - [Architecture](Architecture)
+- [Acknowledgements](Acknowledgements)

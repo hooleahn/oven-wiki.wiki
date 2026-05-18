@@ -2,6 +2,8 @@
 
 Oven integrates with OCI-compatible container registries to share base VM images across machines and teams. You can push a locally built base image to a registry and pull it on any other Mac running Oven and Tart.
 
+This is supported through Tart's own function for pulling and pushing images from/to registries.
+
 ---
 
 ## Supported Registries

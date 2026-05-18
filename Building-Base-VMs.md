@@ -130,7 +130,7 @@ In [Preferences → Build](Preferences#build), you can configure what happens af
 
 ## Validating a Template
 
-Before running a full build, click **Validate** in the detail pane. Oven runs `packer validate` and shows any errors inline. This is faster than a full build for catching HCL syntax or variable issues.
+Before running a full build, click **Validate** in the detail pane. Oven runs `packer validate` and shows any errors inline. This is faster than a full build for catching HCL syntax or variable issues. Only syntax is validated. Boot commands and building blocks can fail as `packer validate` doesn't catch these issues.
 
 ---
 

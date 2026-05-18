@@ -18,6 +18,9 @@ The MDM integration flow:
 
 ## Connecting to Jamf Pro
 
+#### WARNING: Before using in a production workflow, connect to a sandbox or test instance of a Jamf Pro server to test Oven's functionality.
+#### Stick to the least-privilege principle and don't grant the User account or API Client used in Oven more privileges than required.
+
 ### Add a Server
 
 1. Go to [Preferences → Integrations](Preferences#integrations).
@@ -43,7 +46,6 @@ The account Oven uses needs the following Jamf privileges depending on which fea
 | Check enrollment status | Read Computers |
 | Delete device from Jamf | Delete Computers |
 | Check invitation status | Read Computer Enrollment Invitations |
-| Manage device | Update Computers |
 
 Oven displays the detected privileges after a successful connection test.
 
@@ -104,15 +106,9 @@ These actions use the Jamf Pro API and require the associated MDM Server to be c
 
 ---
 
-## Automatic Computer Name
+## Automatic Random Serial Number
 
-When combined with the **Random Computer Name** building block, each cloned VM gets a unique hostname. This prevents Jamf from treating multiple clones as the same device.
-
-To set this up:
-1. Attach the **Random Computer Name** building block to the base VM build.
-2. Assign an MDM profile to the build.
-
-Each clone will enroll in Jamf as a distinct device with a unique name.
+Each cloned VM gets a unique serial number. This prevents Jamf from treating multiple clones as the same device.
 
 ---
 
@@ -125,3 +121,9 @@ Each clone will enroll in Jamf as a distinct device with a unique name.
 | VM does not appear in Jamf after build | Check the build log for MDM provisioner errors; verify the invitation ID is correct and not expired |
 | Invitation expired | Create a new enrollment invitation in Jamf and update the MDM Profile in Oven |
 | Multiple clones appear as one device | Add the Random Computer Name building block to the base image build |
+
+---
+
+## Other MDMs
+
+At this time there are no plans to support other MDMs. PRs and contributions are welcome.

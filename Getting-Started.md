@@ -101,8 +101,25 @@ The menubar extra lists most-recently launched VMs, and you can additionally pin
 
 ---
 
+## OS Permissions
+
+Oven needs the following permissions
+
+- Disk Access – If VMs are stored in a different path than the default one.
+- Local Network Access – Required for connecting via SSH to VMs.
+
+Those are it off the top of my head. Holler if you see any other being requested.
+
+---
+
 ## Next Steps
 
 - [Build a base image](Building-Base-VMs)
 - [Create your first VM](Virtual-Machines#creating-a-vm)
 - [Set up notifications](Notifications)
+
+---
+
+## Reporting Issues and Feedback
+
+You can create an issue in this repository or let's chat over at the #oven-beta channel in the MacAdmins Slack!

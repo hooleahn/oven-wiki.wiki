@@ -4,6 +4,9 @@ A **Base VM** is a fully provisioned macOS image that serves as the source for c
 
 Oven uses [Packer](https://www.packer.io) with the [Tart Packer plugin](https://github.com/cirruslabs/packer-plugin-tart) to build base images.
 
+<img width="1392" alt="Base VMs" src="https://github.com/user-attachments/assets/30f739fd-717a-45aa-aabf-c451384f4c6e" />
+
+
 ---
 
 ## Overview of the Build Process

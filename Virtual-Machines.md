@@ -2,6 +2,9 @@
 
 This page covers day-to-day VM management: creating, cloning, starting, stopping, connecting via SSH, and organizing with tags.
 
+<img width="1392" alt="Main" src="https://github.com/user-attachments/assets/02c83ba3-0dcf-4379-9fff-48178b48a401" />
+
+
 ---
 
 ## VM States

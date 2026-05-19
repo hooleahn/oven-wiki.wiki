@@ -2,6 +2,9 @@
 
 Open Preferences with **⌘,** or from the **Oven** menu. There are six tabs.
 
+<img width="1012" alt="Preferences - General" src="https://github.com/user-attachments/assets/254de594-7499-40f4-99cf-980648fd8857" />
+
+
 ---
 
 ## Build

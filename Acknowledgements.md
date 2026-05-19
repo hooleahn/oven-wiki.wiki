@@ -107,7 +107,7 @@ Cropped versions of macOS built-in wallpapers are included just for VM reference
 
 [Rob's](https://motionbug.com) great work experimenting building VMs with Tart are what led me to get into this whole journey automating and improving my own workflows with Tart and VMs
 
-I most certainly looked up to ("The Tart Factory")[https://github.com/motionbug/detaartenfabriek] for inspiration for how to surface Tart's functions and pulling images from CirrusLabs' image templates.
+I most certainly looked up to ["The Tart Factory"](https://github.com/motionbug/detaartenfabriek) for inspiration for how to surface Tart's functions and pulling images from CirrusLabs' image templates.
 
 ---
 

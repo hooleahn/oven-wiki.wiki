@@ -2,6 +2,9 @@
 
 Oven manages macOS IPSW firmware files — the disk images that Tart uses to create VMs. This page explains where firmware comes from, how Oven downloads and stores it, and how to add custom installers.
 
+<img width="1392" alt="macOS Installers" src="https://github.com/user-attachments/assets/2e530025-18e9-4eaf-9ca8-c61ec47621a2" />
+
+
 ---
 
 ## What Is an IPSW?

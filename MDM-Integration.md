@@ -18,8 +18,11 @@ The MDM integration flow:
 
 ## Connecting to Jamf Pro
 
-#### WARNING: Before using in a production workflow, connect to a sandbox or test instance of a Jamf Pro server to test Oven's functionality.
-#### Stick to the least-privilege principle and don't grant the User account or API Client used in Oven more privileges than required.
+**WARNING: Before using in a production workflow, connect to a sandbox or test instance of a Jamf Pro server to test Oven's functionality. **
+**Stick to the least-privilege principle and don't grant the User account or API Client used in Oven more privileges than required.**
+
+<img width="1392" alt="MDM Servers" src="https://github.com/user-attachments/assets/6895747c-d56d-42c9-bb3d-46a25ba9f051" />
+
 
 ### Add a Server
 
@@ -55,13 +58,16 @@ You can add multiple Jamf Pro instances (e.g., production and staging). Select t
 
 ---
 
-## MDM Profiles
+## Enrollment Profiles
 
-An **MDM Profile** in Oven represents an enrollment invitation. It stores the information needed to enroll a VM with a specific Jamf server.
+An **Enrollment Profile** in Oven represents an enrollment invitation. It stores the information needed to enroll a VM with a specific Jamf server.
 
-### Creating an MDM Profile
+<img width="1392" alt="Enrollment" src="https://github.com/user-attachments/assets/211a57d1-5dfc-427f-b9ac-6f62c8454e02" />
 
-1. Navigate to the **MDM Profiles** section (accessible from the sidebar or from a Base VM's detail pane).
+
+### Creating an Enrollment Profile
+
+1. Navigate to the **Enrollment* section.
 2. Click **+ New Profile**.
 3. Configure:
    - **Display Name** — identifies this profile in the UI

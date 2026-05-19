@@ -18,7 +18,7 @@ Common use cases:
 
 ---
 
-## What Each Workspace Isolates
+## What Each Profile Isolates
 
 | Resource | Per Profile |
 |---|---|

@@ -2,6 +2,9 @@
 
 Oven's template system separates *what to build* (the Packer HCL template) from *how to provision it* (building blocks). This page covers both.
 
+<img width="1392" alt="Recipes" src="https://github.com/user-attachments/assets/2fd52a14-d428-4e1c-a4f2-9acefb0f55be" />
+
+
 ---
 
 ## Packer Templates

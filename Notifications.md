@@ -2,6 +2,9 @@
 
 Oven can notify you when long-running operations finish — base VM builds, IPSW downloads, registry pushes and pulls, and VM state changes.
 
+<img width="1012" height="600" alt="Preferences - Notifications" src="https://github.com/user-attachments/assets/15059902-2737-4488-90d7-d107449f63e9" />
+
+
 ---
 
 ## Notification Channels

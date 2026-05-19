@@ -4,6 +4,9 @@ Oven integrates with OCI-compatible container registries to share base VM images
 
 This is supported through Tart's own function for pulling and pushing images from/to registries.
 
+<img width="1392" alt="Image Registry" src="https://github.com/user-attachments/assets/79ee3780-b385-42ee-8c33-e150dacd5300" />
+
+
 ---
 
 ## Supported Registries

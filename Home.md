@@ -2,8 +2,7 @@
 
 **Oven** is a native macOS application for building and managing macOS virtual machines. It provides a polished GUI around industry-standard tools — [Tart](https://tart.run), [Packer](https://www.packer.io), and [mist-cli](https://github.com/ninxsoft/mist-cli) — so you can provision, clone, and operate macOS VMs without wrestling with the command line.
 
-<img width="1392" height="801" alt="Main" src="https://github.com/user-attachments/assets/bc529161-6e8f-445f-95d7-7cb52395f668" />
-
+<img width="1392" height="801" alt="Main" src="https://github.com/user-attachments/assets/f47f94ed-bc4f-4c8e-a0d4-d7a25f71c817" />
 
 ---
 

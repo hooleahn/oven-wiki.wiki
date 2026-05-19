@@ -18,7 +18,7 @@
 
 **Advanced**
 
-- [App Profiles](App Profiles)
+- [App Profiles](App-Profiles)
 - [Preferences](Preferences)
 - [Architecture](Architecture)
 

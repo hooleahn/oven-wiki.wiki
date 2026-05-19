@@ -18,7 +18,7 @@
 
 **Advanced**
 
-- [Workspaces](Workspaces)
+- [App Profiles](App Profiles)
 - [Preferences](Preferences)
 - [Architecture](Architecture)
 

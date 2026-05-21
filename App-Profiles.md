@@ -2,7 +2,7 @@
 
 Oven supports multiple **Profiles** so you can maintain completely isolated settings on a single Mac. Each profile has its own VMs, IPSW storage, Packer templates, and metadata.
 
-<img width="1012" height="600" alt="Preferences - Profiles" src="https://github.com/user-attachments/assets/50c29920-1ac2-4627-a845-24eaad8e12dd" />
+<img width="1012" alt="Preferences - Profiles" src="https://github.com/user-attachments/assets/50c29920-1ac2-4627-a845-24eaad8e12dd" />
 
 
 ---

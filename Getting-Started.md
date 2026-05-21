@@ -4,7 +4,7 @@
 
 | Requirement | Minimum | Recommended |
 |---|---|---|
-| macOS | 14.0 (Ventura) | 15+ (Sequoia) |
+| macOS | 14.0 (Sonoma) | 15+ (Sequoia) |
 | CPU | Any Apple Silicon | M2 or later |
 | RAM | 8 GB | 16 GB or more |
 | Disk | 50 GB free | 100 GB+ free |
@@ -57,7 +57,7 @@ Oven requires five command-line tools. By default it manages them itself:
 | `packer` | Infrastructure-as-code provisioning |
 | `mist-cli` | Alternative macOS firmware listing |
 | `jq` | JSON parsing within build pipelines |
-| `sshpass` | Password-based SSH to VMs |
+| `sshpass` | Password-based SSH to VMs (automatic download not yet implemented) |
 
 Click **Download Tools** and Oven fetches the correct versions automatically. You can also point Oven at tools you already have installed — see [Preferences → Tools](Preferences#tools).
 

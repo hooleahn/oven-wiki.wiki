@@ -22,9 +22,9 @@
 
 ## Requirements
 
-- **macOS 14.0 (Ventura) or later** — Apple Silicon Mac strongly recommended
-- **Xcode 15.4+** (when building from source)
-- External tools (Tart, Packer, mist-cli, jq, sshpass) are downloaded and managed automatically by Oven on first launch
+- **macOS 14.0 (Sonoma) or later** — Apple Silicon Mac strongly recommended
+- **Xcode 26.4+** (when building from source)
+- External tools (Tart, Packer, mist-cli, jq) are downloaded and managed automatically by Oven on first launch
 
 ---
 

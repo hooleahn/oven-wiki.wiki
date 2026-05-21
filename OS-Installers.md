@@ -83,16 +83,6 @@ You can register IPSW files you obtained outside of Oven — for example, beta b
 
 The custom installer now appears alongside the standard entries and can be selected when creating a Base VM.
 
-### Custom OS Entries
-
-If you are building VMs from an OS that Oven does not recognize (for example, a private beta), you can define a **Custom OS Entry**:
-
-1. Click **+ Add Custom OS**.
-2. Provide a name, version number, and any identifying metadata.
-3. Associate it with a downloaded IPSW or a custom installer.
-
-Custom OS entries appear in the OS version picker in all build configuration UIs.
-
 ---
 
 ## Storage

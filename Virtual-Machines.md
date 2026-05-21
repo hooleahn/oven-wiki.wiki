@@ -53,8 +53,7 @@ See [OCI Registry — Cloning from a Registry](OCI-Registry#cloning-from-a-regis
 |---|---|
 | **Start** | Select VM → click **Start** in the detail pane, or click the play icon in the VM card |
 | **Stop** | Select a running VM → click **Stop** |
-| **Resume** | Select a suspended VM → click **Start** |
-| **Force Stop** | Use the menu bar extra or Tart CLI if the UI is unresponsive |
+| **Force Stop** | Use the Tart CLI if the UI is unresponsive |
 
 Oven opens a start mode selector when you start a VM from the Card view. It starts in Tart UI when started from the detail pane.
 
